@@ -16,7 +16,7 @@ or Maven
 <dependency>
     <groupId>org.onepf</groupId>
     <artifactId>opfutils</artifactId>
-    <version>0.1.21</version>
+    <version>0.1.22</version>
 </dependency>
 ```
 
