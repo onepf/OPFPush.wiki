@@ -18,5 +18,8 @@ Configuration.Builder configBuilder = new Configuration.Builder()
 OPFPush.init(this, configBuilder.build());
 OPFPush.getHelper().register();
 ```
+Add dependency and update your AndroidManifest.xml file as described on this [page][gcm-push-provider].
 
 It's all you have to do for simple using of GCM.
+
+[gcm-push-provider]: https://github.com/onepf/OPFPush/tree/master/opfpush-providers/gcm
