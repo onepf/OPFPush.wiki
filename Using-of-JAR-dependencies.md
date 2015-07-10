@@ -1,8 +1,8 @@
 ## Download
 
-Download [the latest JAR](https://github.com/onepf/OPFPush/releases/download/v0.2.3/opfpush-0.2.3.jar) of OPFPush and [the latest JAR](https://github.com/onepf/OPFUtils/releases/download/v0.1.22/opfutils-0.1.22.jar) of OPFUtils or grab it via Gradle:
+Download [the latest JAR](https://github.com/onepf/OPFPush/releases/download/v0.3.0/opfpush-0.3.0.jar) of OPFPush and [the latest JAR](https://github.com/onepf/OPFUtils/releases/download/v0.1.22/opfutils-0.1.22.jar) of OPFUtils or grab it via Gradle:
 ```groovy
-compile 'org.onepf:opfpush:0.2.3'
+compile 'org.onepf:opfpush:0.3.0'
 compile 'org.onepf:opfutils:0.1.22'
 ```
 
@@ -11,7 +11,7 @@ or Maven
 <dependency>
     <groupId>org.onepf</groupId>
     <artifactId>opfpush</artifactId>
-    <version>0.2.3</version>
+    <version>0.3.0</version>
 </dependency>
 <dependency>
     <groupId>org.onepf</groupId>
