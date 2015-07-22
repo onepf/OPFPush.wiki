@@ -1,7 +1,7 @@
 The OPFPush library supports notification messaging. The mechanism is similar to [GCM Notification payload support](https://developers.google.com/cloud-messaging/server-ref#notification-payload-support).
 
 The `NotificationMaker` interface was added to OPFPush for customizing notifications. You can add an instance of your own implementation for a push provider in a constructor. The default implementation which is used in `BasePushProvider` is `OPFNotificationMaker`. 
-To send push message which is handled as notification payload you must add to your `data` the `opf_notification` field which must has `true` value. Also, you have to add the same parameters as for GCM notification messages.
+To send a push message which is handled as a notification payload you must add to your `data` the `opf_notification` field which must has `true` value. Also, you have to add the same parameters as for GCM notification messages.
 
 
 Parameters for notification messaging by platform: 
